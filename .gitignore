@@ -1,0 +1,18 @@
+﻿# Dependencies
+**/node_modules/
+
+# Builds
+**/dist/
+**/build/
+**/coverage/
+
+# Env files
+**/.env
+**/.env.*
+
+# Logs
+**/*.log
+
+# OS
+.DS_Store
+Thumbs.db
